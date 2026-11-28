@@ -463,63 +463,6 @@
     </image>
   </listing>
   <listing>
-    <vehicle_id>13494</vehicle_id>
-    <description>123,855 miles, Black exterior, 6 SPEED MANUAL, 1.6L I-4 DI DOHC CVVT 1.6 — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
-    <url>https://autodepotrussellville.com/inventory/25003/view/13494/Russellville-AL/2015-Kia-Soul</url>
-    <title>2015 Kia Soul Base</title>
-    <body_style>SUV</body_style>
-    <price>12995.00 USD</price>
-    <address format="simple">
-      <component name="addr1">16180 Highway 43</component>
-      <component name="city">Russellville</component>
-      <component name="region">AL</component>
-      <component name="postal_code">35653</component>
-      <component name="country">US</component>
-    </address>
-    <make>Kia</make>
-    <model>Soul</model>
-    <year>2015</year>
-    <vin>KNDJN2A28F7115124</vin>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>AVAILABLE</availability>
-    <mileage>
-      <unit>MI</unit>
-      <value>123855</value>
-    </mileage>
-    <transmission>6 SPEED MANUAL</transmission>
-    <drivetrain></drivetrain>
-    <exterior_color>Black</exterior_color>
-    <interior_color></interior_color>
-    <vehicle_type>car_truck</vehicle_type>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13494/9d6036cd6077ef0c49bef0d76b51f526ea0b43ce</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13494/6d02fdb9342feadfef91194af7fec0e83179cd0b</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13494/71800428e8e4d9fdc5d96e7f229c397bc545fc0c</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13494/a2816d98300952d0552dc65e145f7e66c140b461</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13494/53a7e50b79a423d11f0b25feaa6220f5ede588f3</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13494/565e38f304b66f735ff30e37dae126c1691c8c7c</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13494/a88b4e34eb31a7949a069201dfd5c8f67a3f2b6d</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13494/aaacbe35fbe659d35111396207c14bdf5430cb6b</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13494/356f4c90330353a717b4abdab415be2be4597d20</url>
-    </image>
-  </listing>
-  <listing>
     <vehicle_id>13513</vehicle_id>
     <description>131,235 miles, Silver exterior, 2.0L I-4 DI DOHC 2.0L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
     <url>https://autodepotrussellville.com/inventory/25003/view/13513/Russellville-AL/2015-Kia-Soul</url>
@@ -574,6 +517,63 @@
     </image>
     <image>
       <url>https://autodepotrussellville.com/service/picture/25003/13513/a0556fa7fe5b0e03b19db9febd25cb424065ce5f</url>
+    </image>
+  </listing>
+  <listing>
+    <vehicle_id>13494</vehicle_id>
+    <description>123,855 miles, Black exterior, 6 SPEED MANUAL, 1.6L I-4 DI DOHC CVVT 1.6 — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
+    <url>https://autodepotrussellville.com/inventory/25003/view/13494/Russellville-AL/2015-Kia-Soul</url>
+    <title>2015 Kia Soul Base</title>
+    <body_style>SUV</body_style>
+    <price>12995.00 USD</price>
+    <address format="simple">
+      <component name="addr1">16180 Highway 43</component>
+      <component name="city">Russellville</component>
+      <component name="region">AL</component>
+      <component name="postal_code">35653</component>
+      <component name="country">US</component>
+    </address>
+    <make>Kia</make>
+    <model>Soul</model>
+    <year>2015</year>
+    <vin>KNDJN2A28F7115124</vin>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>AVAILABLE</availability>
+    <mileage>
+      <unit>MI</unit>
+      <value>123855</value>
+    </mileage>
+    <transmission>6 SPEED MANUAL</transmission>
+    <drivetrain></drivetrain>
+    <exterior_color>Black</exterior_color>
+    <interior_color></interior_color>
+    <vehicle_type>car_truck</vehicle_type>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13494/9d6036cd6077ef0c49bef0d76b51f526ea0b43ce</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13494/6d02fdb9342feadfef91194af7fec0e83179cd0b</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13494/71800428e8e4d9fdc5d96e7f229c397bc545fc0c</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13494/a2816d98300952d0552dc65e145f7e66c140b461</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13494/53a7e50b79a423d11f0b25feaa6220f5ede588f3</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13494/565e38f304b66f735ff30e37dae126c1691c8c7c</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13494/a88b4e34eb31a7949a069201dfd5c8f67a3f2b6d</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13494/aaacbe35fbe659d35111396207c14bdf5430cb6b</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13494/356f4c90330353a717b4abdab415be2be4597d20</url>
     </image>
   </listing>
   <listing>
@@ -634,63 +634,6 @@
     </image>
   </listing>
   <listing>
-    <vehicle_id>13526</vehicle_id>
-    <description>108,104 miles, White exterior, 2.0L I-4 DI DOHC 2.0L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
-    <url>https://autodepotrussellville.com/inventory/25003/view/13526/Russellville-AL/2016-Kia-Soul</url>
-    <title>2016 Kia Soul +</title>
-    <body_style>SUV</body_style>
-    <price>13995.00 USD</price>
-    <address format="simple">
-      <component name="addr1">16180 Highway 43</component>
-      <component name="city">Russellville</component>
-      <component name="region">AL</component>
-      <component name="postal_code">35653</component>
-      <component name="country">US</component>
-    </address>
-    <make>Kia</make>
-    <model>Soul</model>
-    <year>2016</year>
-    <vin>KNDJP3A51G7332252</vin>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>AVAILABLE</availability>
-    <mileage>
-      <unit>MI</unit>
-      <value>108104</value>
-    </mileage>
-    <transmission></transmission>
-    <drivetrain></drivetrain>
-    <exterior_color>White</exterior_color>
-    <interior_color></interior_color>
-    <vehicle_type>car_truck</vehicle_type>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13526/64665ebc15262edafc1012283d641d15fec6ee88</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13526/74f9e571756d7cc97af1208759fd7e7409846c4c</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13526/0e95e7229c40afd0d563787d6d2f95bdd770d22e</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13526/a8ba6a3b621320a93b1743f0a474333c5704963e</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13526/96c94267ad0bcbd26449afcec2b2351aef521b1d</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13526/2934ab236b49e702644a55d1f47ed40273d4f6a9</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13526/ea5ccea116ad8711e24cb03fff7aafd8c044d51e</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13526/ee1c867ae9b210f65b6e5e9a81159643d341d5d3</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13526/65d7f63d2e8fde796a9f374af6f1ce2338b1697a</url>
-    </image>
-  </listing>
-  <listing>
     <vehicle_id>13515</vehicle_id>
     <description>124,743 miles, Black exterior, 2.0L I-4 DI DOHC 2.0L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
     <url>https://autodepotrussellville.com/inventory/25003/view/13515/Russellville-AL/2017-Kia-Soul</url>
@@ -745,6 +688,63 @@
     </image>
     <image>
       <url>https://autodepotrussellville.com/service/picture/25003/13515/25c3faf94281979b0de2e96baa2125003e44d547</url>
+    </image>
+  </listing>
+  <listing>
+    <vehicle_id>13526</vehicle_id>
+    <description>108,104 miles, White exterior, 2.0L I-4 DI DOHC 2.0L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
+    <url>https://autodepotrussellville.com/inventory/25003/view/13526/Russellville-AL/2016-Kia-Soul</url>
+    <title>2016 Kia Soul +</title>
+    <body_style>SUV</body_style>
+    <price>13995.00 USD</price>
+    <address format="simple">
+      <component name="addr1">16180 Highway 43</component>
+      <component name="city">Russellville</component>
+      <component name="region">AL</component>
+      <component name="postal_code">35653</component>
+      <component name="country">US</component>
+    </address>
+    <make>Kia</make>
+    <model>Soul</model>
+    <year>2016</year>
+    <vin>KNDJP3A51G7332252</vin>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>SOLD</availability>
+    <mileage>
+      <unit>MI</unit>
+      <value>108104</value>
+    </mileage>
+    <transmission></transmission>
+    <drivetrain></drivetrain>
+    <exterior_color>White</exterior_color>
+    <interior_color></interior_color>
+    <vehicle_type>car_truck</vehicle_type>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13526/64665ebc15262edafc1012283d641d15fec6ee88</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13526/74f9e571756d7cc97af1208759fd7e7409846c4c</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13526/0e95e7229c40afd0d563787d6d2f95bdd770d22e</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13526/a8ba6a3b621320a93b1743f0a474333c5704963e</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13526/96c94267ad0bcbd26449afcec2b2351aef521b1d</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13526/2934ab236b49e702644a55d1f47ed40273d4f6a9</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13526/ea5ccea116ad8711e24cb03fff7aafd8c044d51e</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13526/ee1c867ae9b210f65b6e5e9a81159643d341d5d3</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13526/65d7f63d2e8fde796a9f374af6f1ce2338b1697a</url>
     </image>
   </listing>
 </listings>
