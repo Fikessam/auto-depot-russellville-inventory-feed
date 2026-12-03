@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:20:40.707Z",
+  "generated_at": "2026-12-03T14:34:47.686Z",
   "location": "Auto Depot Russellville",
   "total_vehicles": 17,
   "vehicles": [
@@ -618,47 +618,6 @@
       "availability": "AVAILABLE"
     },
     {
-      "vin": "KNDJN2A22G7377092",
-      "stock_number": "5580A",
-      "condition": "used",
-      "year": 2016,
-      "make": "Kia",
-      "model": "Soul",
-      "trim": "Base",
-      "title": "2016 Kia Soul Base",
-      "url": "https://autodepotrussellville.com/inventory/25003/view/5580A/Russellville-AL/2016-Kia-Soul",
-      "exterior_color": "Black",
-      "interior_color": null,
-      "drivetrain": null,
-      "transmission": null,
-      "engine": "1.6L I-4 DI DOHC CVVT 1.6",
-      "mileage": 66902,
-      "fuel_type": "Gas",
-      "body_style_raw": "4D Wagon",
-      "description": "WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND",
-      "price": 13995,
-      "images": [
-        "https://autodepotrussellville.com/service/picture/25003/5580A/964036836c3b0d55deb6bc0dc7d5c98132e1a5e9",
-        "https://autodepotrussellville.com/service/picture/25003/5580A/9a1bf1f3a5b19e8a6ee074d340443232a2810da9",
-        "https://autodepotrussellville.com/service/picture/25003/5580A/5177a10d4257599772fd8bee5785d95110326474",
-        "https://autodepotrussellville.com/service/picture/25003/5580A/41f8883d3549a02ecaf2eea95d8d23a7eefac905",
-        "https://autodepotrussellville.com/service/picture/25003/5580A/87eb5032491437309bd9a839f8a163caa2f7a986",
-        "https://autodepotrussellville.com/service/picture/25003/5580A/85dd5992ffeab3806052c1f6b2bb1b804d0ad642",
-        "https://autodepotrussellville.com/service/picture/25003/5580A/ae23165e7824ca61861309158ec70b149d3602db",
-        "https://autodepotrussellville.com/service/picture/25003/5580A/fedf4d78b61125f9d635a47d160fdad505894a36",
-        "https://autodepotrussellville.com/service/picture/25003/5580A/d70dcd2ced9ce954a25b3676d260e442bd722ace"
-      ],
-      "dealer_address": {
-        "street": "16180 Highway 43",
-        "city": "Russellville",
-        "state": "AL",
-        "zip": "35653",
-        "country": "US"
-      },
-      "dealer_phone": "256-331-3333",
-      "availability": "SOLD"
-    },
-    {
       "vin": "1HGCR2F33DA180866",
       "stock_number": "13509",
       "condition": "used",
@@ -689,6 +648,47 @@
         "https://autodepotrussellville.com/service/picture/25003/13509/d723beefaa781ac03691457593e1ba69e93178d4",
         "https://autodepotrussellville.com/service/picture/25003/13509/30d2099349ebf02ee3419fd27ce74caab91d064f",
         "https://autodepotrussellville.com/service/picture/25003/13509/c6f5eca869199669e01acad1269b6c095ee6fb10"
+      ],
+      "dealer_address": {
+        "street": "16180 Highway 43",
+        "city": "Russellville",
+        "state": "AL",
+        "zip": "35653",
+        "country": "US"
+      },
+      "dealer_phone": "256-331-3333",
+      "availability": "SOLD"
+    },
+    {
+      "vin": "KNDJN2A22G7377092",
+      "stock_number": "5580A",
+      "condition": "used",
+      "year": 2016,
+      "make": "Kia",
+      "model": "Soul",
+      "trim": "Base",
+      "title": "2016 Kia Soul Base",
+      "url": "https://autodepotrussellville.com/inventory/25003/view/5580A/Russellville-AL/2016-Kia-Soul",
+      "exterior_color": "Black",
+      "interior_color": null,
+      "drivetrain": null,
+      "transmission": null,
+      "engine": "1.6L I-4 DI DOHC CVVT 1.6",
+      "mileage": 66902,
+      "fuel_type": "Gas",
+      "body_style_raw": "4D Wagon",
+      "description": "WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND",
+      "price": 13995,
+      "images": [
+        "https://autodepotrussellville.com/service/picture/25003/5580A/964036836c3b0d55deb6bc0dc7d5c98132e1a5e9",
+        "https://autodepotrussellville.com/service/picture/25003/5580A/9a1bf1f3a5b19e8a6ee074d340443232a2810da9",
+        "https://autodepotrussellville.com/service/picture/25003/5580A/5177a10d4257599772fd8bee5785d95110326474",
+        "https://autodepotrussellville.com/service/picture/25003/5580A/41f8883d3549a02ecaf2eea95d8d23a7eefac905",
+        "https://autodepotrussellville.com/service/picture/25003/5580A/87eb5032491437309bd9a839f8a163caa2f7a986",
+        "https://autodepotrussellville.com/service/picture/25003/5580A/85dd5992ffeab3806052c1f6b2bb1b804d0ad642",
+        "https://autodepotrussellville.com/service/picture/25003/5580A/ae23165e7824ca61861309158ec70b149d3602db",
+        "https://autodepotrussellville.com/service/picture/25003/5580A/fedf4d78b61125f9d635a47d160fdad505894a36",
+        "https://autodepotrussellville.com/service/picture/25003/5580A/d70dcd2ced9ce954a25b3676d260e442bd722ace"
       ],
       "dealer_address": {
         "street": "16180 Highway 43",
