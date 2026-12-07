@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:53:09.831Z",
+  "generated_at": "2026-12-07T14:17:54.314Z",
   "location": "Auto Depot Russellville",
   "total_vehicles": 16,
   "vehicles": [
@@ -578,47 +578,6 @@
       "availability": "SOLD"
     },
     {
-      "vin": "5J6RE3H4XBL032662",
-      "stock_number": "5568A",
-      "condition": "used",
-      "year": 2011,
-      "make": "Honda",
-      "model": "CR-V",
-      "trim": "SE",
-      "title": "2011 Honda CR-V SE",
-      "url": "https://autodepotrussellville.com/inventory/25003/view/5568A/Russellville-AL/2011-Honda-CR-V",
-      "exterior_color": "Blue",
-      "interior_color": null,
-      "drivetrain": null,
-      "transmission": null,
-      "engine": "2.4L I-4 MPI DOHC 2.4L",
-      "mileage": 117234,
-      "fuel_type": "Gas",
-      "body_style_raw": "4D SUV FWD",
-      "description": "WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIN",
-      "price": 9995,
-      "images": [
-        "https://autodepotrussellville.com/service/picture/25003/5568A/ef157a9fbc3d60f4e09098262ad80b62f378dcc4",
-        "https://autodepotrussellville.com/service/picture/25003/5568A/d16a192b5b29cb1eb8ada0d1b1e59314581eef5f",
-        "https://autodepotrussellville.com/service/picture/25003/5568A/932b8678e3e8e69e5951d54e099876f877c8e60c",
-        "https://autodepotrussellville.com/service/picture/25003/5568A/12c27ef2317e390e881d65048fa1844cd4231d23",
-        "https://autodepotrussellville.com/service/picture/25003/5568A/67a2ac4ea28c39bbddc35375f5989a8bb8ca72fa",
-        "https://autodepotrussellville.com/service/picture/25003/5568A/0098ccd11a0c9d7a0f858d3d8b2f977e40092d77",
-        "https://autodepotrussellville.com/service/picture/25003/5568A/891d74ba1c6659843d91c211010359b55aac5616",
-        "https://autodepotrussellville.com/service/picture/25003/5568A/78bf12c80e5d99a0e4bd601f2c7edaaec8290a0f",
-        "https://autodepotrussellville.com/service/picture/25003/5568A/3f28890959d708dc8e099317f46782b7e36d1ce6"
-      ],
-      "dealer_address": {
-        "street": "16180 Highway 43",
-        "city": "Russellville",
-        "state": "AL",
-        "zip": "35653",
-        "country": "US"
-      },
-      "dealer_phone": "256-331-3333",
-      "availability": "SOLD"
-    },
-    {
       "vin": "5NPD74LF6HH151606",
       "stock_number": "13550",
       "condition": "used",
@@ -648,6 +607,47 @@
         "https://autodepotrussellville.com/service/picture/25003/13550/6606e4e73768ba02fbaf01b0ec892106630ac2d3",
         "https://autodepotrussellville.com/service/picture/25003/13550/38d6b3149412c453fc3529f3d0aef12421047146",
         "https://autodepotrussellville.com/service/picture/25003/13550/6b4b612d5f40f7935f164acb51a4a7e5ce323a8e"
+      ],
+      "dealer_address": {
+        "street": "16180 Highway 43",
+        "city": "Russellville",
+        "state": "AL",
+        "zip": "35653",
+        "country": "US"
+      },
+      "dealer_phone": "256-331-3333",
+      "availability": "SOLD"
+    },
+    {
+      "vin": "5J6RE3H4XBL032662",
+      "stock_number": "5568A",
+      "condition": "used",
+      "year": 2011,
+      "make": "Honda",
+      "model": "CR-V",
+      "trim": "SE",
+      "title": "2011 Honda CR-V SE",
+      "url": "https://autodepotrussellville.com/inventory/25003/view/5568A/Russellville-AL/2011-Honda-CR-V",
+      "exterior_color": "Blue",
+      "interior_color": null,
+      "drivetrain": null,
+      "transmission": null,
+      "engine": "2.4L I-4 MPI DOHC 2.4L",
+      "mileage": 117234,
+      "fuel_type": "Gas",
+      "body_style_raw": "4D SUV FWD",
+      "description": "WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIN",
+      "price": 9995,
+      "images": [
+        "https://autodepotrussellville.com/service/picture/25003/5568A/ef157a9fbc3d60f4e09098262ad80b62f378dcc4",
+        "https://autodepotrussellville.com/service/picture/25003/5568A/d16a192b5b29cb1eb8ada0d1b1e59314581eef5f",
+        "https://autodepotrussellville.com/service/picture/25003/5568A/932b8678e3e8e69e5951d54e099876f877c8e60c",
+        "https://autodepotrussellville.com/service/picture/25003/5568A/12c27ef2317e390e881d65048fa1844cd4231d23",
+        "https://autodepotrussellville.com/service/picture/25003/5568A/67a2ac4ea28c39bbddc35375f5989a8bb8ca72fa",
+        "https://autodepotrussellville.com/service/picture/25003/5568A/0098ccd11a0c9d7a0f858d3d8b2f977e40092d77",
+        "https://autodepotrussellville.com/service/picture/25003/5568A/891d74ba1c6659843d91c211010359b55aac5616",
+        "https://autodepotrussellville.com/service/picture/25003/5568A/78bf12c80e5d99a0e4bd601f2c7edaaec8290a0f",
+        "https://autodepotrussellville.com/service/picture/25003/5568A/3f28890959d708dc8e099317f46782b7e36d1ce6"
       ],
       "dealer_address": {
         "street": "16180 Highway 43",

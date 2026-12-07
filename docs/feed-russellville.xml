@@ -802,63 +802,6 @@
     </image>
   </listing>
   <listing>
-    <vehicle_id>5568A</vehicle_id>
-    <description>117,234 miles, Blue exterior, 2.4L I-4 MPI DOHC 2.4L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIN</description>
-    <url>https://autodepotrussellville.com/inventory/25003/view/5568A/Russellville-AL/2011-Honda-CR-V</url>
-    <title>2011 Honda CR-V SE</title>
-    <body_style>SUV</body_style>
-    <price>9995.00 USD</price>
-    <address format="simple">
-      <component name="addr1">16180 Highway 43</component>
-      <component name="city">Russellville</component>
-      <component name="region">AL</component>
-      <component name="postal_code">35653</component>
-      <component name="country">US</component>
-    </address>
-    <make>Honda</make>
-    <model>CR-V</model>
-    <year>2011</year>
-    <vin>5J6RE3H4XBL032662</vin>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>SOLD</availability>
-    <mileage>
-      <unit>MI</unit>
-      <value>117234</value>
-    </mileage>
-    <transmission></transmission>
-    <drivetrain></drivetrain>
-    <exterior_color>Blue</exterior_color>
-    <interior_color></interior_color>
-    <vehicle_type>car_truck</vehicle_type>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/5568A/ef157a9fbc3d60f4e09098262ad80b62f378dcc4</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/5568A/d16a192b5b29cb1eb8ada0d1b1e59314581eef5f</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/5568A/932b8678e3e8e69e5951d54e099876f877c8e60c</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/5568A/12c27ef2317e390e881d65048fa1844cd4231d23</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/5568A/67a2ac4ea28c39bbddc35375f5989a8bb8ca72fa</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/5568A/0098ccd11a0c9d7a0f858d3d8b2f977e40092d77</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/5568A/891d74ba1c6659843d91c211010359b55aac5616</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/5568A/78bf12c80e5d99a0e4bd601f2c7edaaec8290a0f</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/5568A/3f28890959d708dc8e099317f46782b7e36d1ce6</url>
-    </image>
-  </listing>
-  <listing>
     <vehicle_id>13550</vehicle_id>
     <description>156,096 miles, Gold exterior, 2.0L I-4 MPI DOHC 2.0L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIN</description>
     <url>https://autodepotrussellville.com/inventory/25003/view/13550/Russellville-AL/2017-Hyundai-Elantra</url>
@@ -913,6 +856,63 @@
     </image>
     <image>
       <url>https://autodepotrussellville.com/service/picture/25003/13550/6b4b612d5f40f7935f164acb51a4a7e5ce323a8e</url>
+    </image>
+  </listing>
+  <listing>
+    <vehicle_id>5568A</vehicle_id>
+    <description>117,234 miles, Blue exterior, 2.4L I-4 MPI DOHC 2.4L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIN</description>
+    <url>https://autodepotrussellville.com/inventory/25003/view/5568A/Russellville-AL/2011-Honda-CR-V</url>
+    <title>2011 Honda CR-V SE</title>
+    <body_style>SUV</body_style>
+    <price>9995.00 USD</price>
+    <address format="simple">
+      <component name="addr1">16180 Highway 43</component>
+      <component name="city">Russellville</component>
+      <component name="region">AL</component>
+      <component name="postal_code">35653</component>
+      <component name="country">US</component>
+    </address>
+    <make>Honda</make>
+    <model>CR-V</model>
+    <year>2011</year>
+    <vin>5J6RE3H4XBL032662</vin>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>SOLD</availability>
+    <mileage>
+      <unit>MI</unit>
+      <value>117234</value>
+    </mileage>
+    <transmission></transmission>
+    <drivetrain></drivetrain>
+    <exterior_color>Blue</exterior_color>
+    <interior_color></interior_color>
+    <vehicle_type>car_truck</vehicle_type>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/5568A/ef157a9fbc3d60f4e09098262ad80b62f378dcc4</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/5568A/d16a192b5b29cb1eb8ada0d1b1e59314581eef5f</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/5568A/932b8678e3e8e69e5951d54e099876f877c8e60c</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/5568A/12c27ef2317e390e881d65048fa1844cd4231d23</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/5568A/67a2ac4ea28c39bbddc35375f5989a8bb8ca72fa</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/5568A/0098ccd11a0c9d7a0f858d3d8b2f977e40092d77</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/5568A/891d74ba1c6659843d91c211010359b55aac5616</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/5568A/78bf12c80e5d99a0e4bd601f2c7edaaec8290a0f</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/5568A/3f28890959d708dc8e099317f46782b7e36d1ce6</url>
     </image>
   </listing>
 </listings>
