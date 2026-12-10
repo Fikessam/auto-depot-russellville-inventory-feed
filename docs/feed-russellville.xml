@@ -460,63 +460,6 @@
     </image>
   </listing>
   <listing>
-    <vehicle_id>13546</vehicle_id>
-    <description>103,880 miles, Grey exterior, 1.6L I-4 DI DOHC T/C 1.6L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
-    <url>https://autodepotrussellville.com/inventory/25003/view/13546/Russellville-AL/2015-Kia-Forte-Koup</url>
-    <title>2015 Kia Forte Koup SX</title>
-    <body_style>SEDAN</body_style>
-    <price>13995.00 USD</price>
-    <address format="simple">
-      <component name="addr1">16180 Highway 43</component>
-      <component name="city">Russellville</component>
-      <component name="region">AL</component>
-      <component name="postal_code">35653</component>
-      <component name="country">US</component>
-    </address>
-    <make>Kia</make>
-    <model>Forte Koup</model>
-    <year>2015</year>
-    <vin>KNAFZ6A31F5263814</vin>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>AVAILABLE</availability>
-    <mileage>
-      <unit>MI</unit>
-      <value>103880</value>
-    </mileage>
-    <transmission></transmission>
-    <drivetrain></drivetrain>
-    <exterior_color>Grey</exterior_color>
-    <interior_color></interior_color>
-    <vehicle_type>car_truck</vehicle_type>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/d34db31ceb5df8c998ac23141cab4c7704868da1</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/05ba6e803c3cfdf7a3eed3596dcb3f91c85e9e79</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/9238f75739145f1bfdc785a7aa5aadc990515784</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/91453aff5e3c5b81006f3d86e5b56fde495d54da</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/861cdae3671c7a5c7df153abfc5509507da5d75a</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/d261351c0a870c8d563aeba96386db8620a34568</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/63a07b8f69922f5f8571073e5316c06720e0a8e5</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/e8b07476d455451e3bb8a538259ff870465e2544</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/f288804a8867867b88b51b6a6263a63164fb6b3b</url>
-    </image>
-  </listing>
-  <listing>
     <vehicle_id>13494</vehicle_id>
     <description>123,855 miles, Black exterior, 6 SPEED MANUAL, 1.6L I-4 DI DOHC CVVT 1.6 — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
     <url>https://autodepotrussellville.com/inventory/25003/view/13494/Russellville-AL/2015-Kia-Soul</url>
@@ -799,12 +742,12 @@
     </image>
   </listing>
   <listing>
-    <vehicle_id>13486</vehicle_id>
-    <description>195,384 miles, Grey exterior, 3.5L V6 MPI SOHC VTEC 3.5 — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
-    <url>https://autodepotrussellville.com/inventory/25003/view/13486/Russellville-AL/2013-Honda-Odyssey</url>
-    <title>2013 Honda Odyssey EX-L</title>
-    <body_style>VAN</body_style>
-    <price>12995.00 USD</price>
+    <vehicle_id>13546</vehicle_id>
+    <description>103,880 miles, Grey exterior, 1.6L I-4 DI DOHC T/C 1.6L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
+    <url>https://autodepotrussellville.com/inventory/25003/view/13546/Russellville-AL/2015-Kia-Forte-Koup</url>
+    <title>2015 Kia Forte Koup SX</title>
+    <body_style>SEDAN</body_style>
+    <price>13995.00 USD</price>
     <address format="simple">
       <component name="addr1">16180 Highway 43</component>
       <component name="city">Russellville</component>
@@ -812,15 +755,15 @@
       <component name="postal_code">35653</component>
       <component name="country">US</component>
     </address>
-    <make>Honda</make>
-    <model>Odyssey</model>
-    <year>2013</year>
-    <vin>5FNRL5H6XDB016797</vin>
+    <make>Kia</make>
+    <model>Forte Koup</model>
+    <year>2015</year>
+    <vin>KNAFZ6A31F5263814</vin>
     <state_of_vehicle>USED</state_of_vehicle>
     <availability>SOLD</availability>
     <mileage>
       <unit>MI</unit>
-      <value>195384</value>
+      <value>103880</value>
     </mileage>
     <transmission></transmission>
     <drivetrain></drivetrain>
@@ -828,34 +771,31 @@
     <interior_color></interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13486/7b2c31141b7156d1260172ef9322daf26ac904f6</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13546/d34db31ceb5df8c998ac23141cab4c7704868da1</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13486/031b0b22fd04a949a41d7251fec3b6f50263f303</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13546/05ba6e803c3cfdf7a3eed3596dcb3f91c85e9e79</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13486/92acf10f26e1132f79fd2813aa09f642d382601e</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13546/9238f75739145f1bfdc785a7aa5aadc990515784</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13486/f3495e005a25e63fdd6b2caa1976c552fbdbc09d</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13546/91453aff5e3c5b81006f3d86e5b56fde495d54da</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13486/ca16140a42290f5b6e04331f002eda00e6e9b17c</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13546/861cdae3671c7a5c7df153abfc5509507da5d75a</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13486/94c63f312f3b70ee93c059a913a8b49b607d2ea5</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13546/d261351c0a870c8d563aeba96386db8620a34568</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13486/feccb6b62be76fe98d147b806f8ddf6b9c01c775</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13546/63a07b8f69922f5f8571073e5316c06720e0a8e5</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13486/d5c436be0134bc1f4bbcc09772c7ab80c15852ca</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13546/e8b07476d455451e3bb8a538259ff870465e2544</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13486/48af2978d5db9b97aa8226cd98c725f9683c32f4</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13486/6135fcc82c71aa0e149992499b8e11ad87ba5626</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13546/f288804a8867867b88b51b6a6263a63164fb6b3b</url>
     </image>
   </listing>
 </listings>
