@@ -175,63 +175,6 @@
     </image>
   </listing>
   <listing>
-    <vehicle_id>13536</vehicle_id>
-    <description>130,674 miles, White exterior, 2.4L I-4 DI DOHC 2.4L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
-    <url>https://autodepotrussellville.com/inventory/25003/view/13536/Russellville-AL/2014-Honda-Accord</url>
-    <title>2014 Honda Accord Sport</title>
-    <body_style>SEDAN</body_style>
-    <price>14995.00 USD</price>
-    <address format="simple">
-      <component name="addr1">16180 Highway 43</component>
-      <component name="city">Russellville</component>
-      <component name="region">AL</component>
-      <component name="postal_code">35653</component>
-      <component name="country">US</component>
-    </address>
-    <make>Honda</make>
-    <model>Accord</model>
-    <year>2014</year>
-    <vin>1HGCR2F5XEA291644</vin>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>AVAILABLE</availability>
-    <mileage>
-      <unit>MI</unit>
-      <value>130674</value>
-    </mileage>
-    <transmission></transmission>
-    <drivetrain></drivetrain>
-    <exterior_color>White</exterior_color>
-    <interior_color></interior_color>
-    <vehicle_type>car_truck</vehicle_type>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13536/871fd88b41c1448ed7fa626f95a10cb3787c7235</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13536/4b030b257a2edcb07dd559dee7dc060b29d35bfb</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13536/2e549c04779b75657c9fe285790f8621948018e7</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13536/f8b18fa2f9f232a3ee29c1e142ed2d18ff71afcd</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13536/a8241f46e2702a0f7685abcf77fd3c9863bc7c42</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13536/be3138a047ea2c38c0e543776d5f5e6bd020577a</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13536/e80ff4c0c929555969d4d260526801b98948c0ef</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13536/6f79439ea0ddbfef4b92d65687b5517ab5bdfffb</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13536/51dd3f0ea33fc1ff27accdd67aa866b56aefcac9</url>
-    </image>
-  </listing>
-  <listing>
     <vehicle_id>13462</vehicle_id>
     <description>140,204 miles, Grey exterior, 1.8L I-4 MPI SOHC 1.8L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
     <url>https://autodepotrussellville.com/inventory/25003/view/13462/Russellville-AL/2012-Honda-Civic</url>
@@ -802,6 +745,63 @@
     </image>
   </listing>
   <listing>
+    <vehicle_id>13529</vehicle_id>
+    <description>115,999 miles, Silver exterior, 1.8L I-4 MPI DOHC 1.8L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
+    <url>https://autodepotrussellville.com/inventory/25003/view/13529/Russellville-AL/2015-Hyundai-Elantra</url>
+    <title>2015 Hyundai Elantra Limited</title>
+    <body_style>SEDAN</body_style>
+    <price>11995.00 USD</price>
+    <address format="simple">
+      <component name="addr1">16180 Highway 43</component>
+      <component name="city">Russellville</component>
+      <component name="region">AL</component>
+      <component name="postal_code">35653</component>
+      <component name="country">US</component>
+    </address>
+    <make>Hyundai</make>
+    <model>Elantra</model>
+    <year>2015</year>
+    <vin>5NPDH4AE0FH557708</vin>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>SOLD</availability>
+    <mileage>
+      <unit>MI</unit>
+      <value>115999</value>
+    </mileage>
+    <transmission></transmission>
+    <drivetrain></drivetrain>
+    <exterior_color>Silver</exterior_color>
+    <interior_color></interior_color>
+    <vehicle_type>car_truck</vehicle_type>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13529/8972eae39be743d2e9b4f1f6e3d2bff5e4b57b56</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13529/45413c43e01e830cae27d9670b86c0667d92cac2</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13529/9691723e23b752965be6fe3b363a9e22135a8f6c</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13529/4818e9cdc6b330aa76e593308ef2bcaac880db3f</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13529/927899c3c905f722b5313c68f1946446a959564c</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13529/95c2211c14a5dac2b99dbe83b2815cb9e65cdf2f</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13529/02b0d4ca1b76cb6291b6866222447479b9059ffb</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13529/7c0d6e868b18c74ed1a2eb5a0e11872c86b4981c</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13529/40d0c2e9134403a68812e93a79188d67a4b1a166</url>
+    </image>
+  </listing>
+  <listing>
     <vehicle_id>13546</vehicle_id>
     <description>103,880 miles, Grey exterior, 1.6L I-4 DI DOHC T/C 1.6L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
     <url>https://autodepotrussellville.com/inventory/25003/view/13546/Russellville-AL/2015-Kia-Forte-Koup</url>
@@ -859,12 +859,12 @@
     </image>
   </listing>
   <listing>
-    <vehicle_id>13529</vehicle_id>
-    <description>115,999 miles, Silver exterior, 1.8L I-4 MPI DOHC 1.8L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
-    <url>https://autodepotrussellville.com/inventory/25003/view/13529/Russellville-AL/2015-Hyundai-Elantra</url>
-    <title>2015 Hyundai Elantra Limited</title>
+    <vehicle_id>13536</vehicle_id>
+    <description>130,674 miles, White exterior, 2.4L I-4 DI DOHC 2.4L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
+    <url>https://autodepotrussellville.com/inventory/25003/view/13536/Russellville-AL/2014-Honda-Accord</url>
+    <title>2014 Honda Accord Sport</title>
     <body_style>SEDAN</body_style>
-    <price>11995.00 USD</price>
+    <price>14995.00 USD</price>
     <address format="simple">
       <component name="addr1">16180 Highway 43</component>
       <component name="city">Russellville</component>
@@ -872,47 +872,47 @@
       <component name="postal_code">35653</component>
       <component name="country">US</component>
     </address>
-    <make>Hyundai</make>
-    <model>Elantra</model>
-    <year>2015</year>
-    <vin>5NPDH4AE0FH557708</vin>
+    <make>Honda</make>
+    <model>Accord</model>
+    <year>2014</year>
+    <vin>1HGCR2F5XEA291644</vin>
     <state_of_vehicle>USED</state_of_vehicle>
     <availability>SOLD</availability>
     <mileage>
       <unit>MI</unit>
-      <value>115999</value>
+      <value>130674</value>
     </mileage>
     <transmission></transmission>
     <drivetrain></drivetrain>
-    <exterior_color>Silver</exterior_color>
+    <exterior_color>White</exterior_color>
     <interior_color></interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/8972eae39be743d2e9b4f1f6e3d2bff5e4b57b56</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13536/871fd88b41c1448ed7fa626f95a10cb3787c7235</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/45413c43e01e830cae27d9670b86c0667d92cac2</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13536/4b030b257a2edcb07dd559dee7dc060b29d35bfb</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/9691723e23b752965be6fe3b363a9e22135a8f6c</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13536/2e549c04779b75657c9fe285790f8621948018e7</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/4818e9cdc6b330aa76e593308ef2bcaac880db3f</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13536/f8b18fa2f9f232a3ee29c1e142ed2d18ff71afcd</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/927899c3c905f722b5313c68f1946446a959564c</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13536/a8241f46e2702a0f7685abcf77fd3c9863bc7c42</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/95c2211c14a5dac2b99dbe83b2815cb9e65cdf2f</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13536/be3138a047ea2c38c0e543776d5f5e6bd020577a</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/02b0d4ca1b76cb6291b6866222447479b9059ffb</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13536/e80ff4c0c929555969d4d260526801b98948c0ef</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/7c0d6e868b18c74ed1a2eb5a0e11872c86b4981c</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13536/6f79439ea0ddbfef4b92d65687b5517ab5bdfffb</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/40d0c2e9134403a68812e93a79188d67a4b1a166</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13536/51dd3f0ea33fc1ff27accdd67aa866b56aefcac9</url>
     </image>
   </listing>
 </listings>
