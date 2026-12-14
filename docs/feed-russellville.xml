@@ -802,63 +802,6 @@
     </image>
   </listing>
   <listing>
-    <vehicle_id>13546</vehicle_id>
-    <description>103,880 miles, Grey exterior, 1.6L I-4 DI DOHC T/C 1.6L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
-    <url>https://autodepotrussellville.com/inventory/25003/view/13546/Russellville-AL/2015-Kia-Forte-Koup</url>
-    <title>2015 Kia Forte Koup SX</title>
-    <body_style>SEDAN</body_style>
-    <price>13995.00 USD</price>
-    <address format="simple">
-      <component name="addr1">16180 Highway 43</component>
-      <component name="city">Russellville</component>
-      <component name="region">AL</component>
-      <component name="postal_code">35653</component>
-      <component name="country">US</component>
-    </address>
-    <make>Kia</make>
-    <model>Forte Koup</model>
-    <year>2015</year>
-    <vin>KNAFZ6A31F5263814</vin>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>SOLD</availability>
-    <mileage>
-      <unit>MI</unit>
-      <value>103880</value>
-    </mileage>
-    <transmission></transmission>
-    <drivetrain></drivetrain>
-    <exterior_color>Grey</exterior_color>
-    <interior_color></interior_color>
-    <vehicle_type>car_truck</vehicle_type>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/d34db31ceb5df8c998ac23141cab4c7704868da1</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/05ba6e803c3cfdf7a3eed3596dcb3f91c85e9e79</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/9238f75739145f1bfdc785a7aa5aadc990515784</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/91453aff5e3c5b81006f3d86e5b56fde495d54da</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/861cdae3671c7a5c7df153abfc5509507da5d75a</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/d261351c0a870c8d563aeba96386db8620a34568</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/63a07b8f69922f5f8571073e5316c06720e0a8e5</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/e8b07476d455451e3bb8a538259ff870465e2544</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13546/f288804a8867867b88b51b6a6263a63164fb6b3b</url>
-    </image>
-  </listing>
-  <listing>
     <vehicle_id>13536</vehicle_id>
     <description>130,674 miles, White exterior, 2.4L I-4 DI DOHC 2.4L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
     <url>https://autodepotrussellville.com/inventory/25003/view/13536/Russellville-AL/2014-Honda-Accord</url>

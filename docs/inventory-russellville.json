@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T14:59:39.129Z",
+  "generated_at": "2026-12-14T13:44:25.762Z",
   "location": "Auto Depot Russellville",
-  "total_vehicles": 16,
+  "total_vehicles": 15,
   "vehicles": [
     {
       "vin": "2GNALBEK2F6350884",
@@ -566,47 +566,6 @@
         "https://autodepotrussellville.com/service/picture/25003/13529/02b0d4ca1b76cb6291b6866222447479b9059ffb",
         "https://autodepotrussellville.com/service/picture/25003/13529/7c0d6e868b18c74ed1a2eb5a0e11872c86b4981c",
         "https://autodepotrussellville.com/service/picture/25003/13529/40d0c2e9134403a68812e93a79188d67a4b1a166"
-      ],
-      "dealer_address": {
-        "street": "16180 Highway 43",
-        "city": "Russellville",
-        "state": "AL",
-        "zip": "35653",
-        "country": "US"
-      },
-      "dealer_phone": "256-331-3333",
-      "availability": "SOLD"
-    },
-    {
-      "vin": "KNAFZ6A31F5263814",
-      "stock_number": "13546",
-      "condition": "used",
-      "year": 2015,
-      "make": "Kia",
-      "model": "Forte Koup",
-      "trim": "SX",
-      "title": "2015 Kia Forte Koup SX",
-      "url": "https://autodepotrussellville.com/inventory/25003/view/13546/Russellville-AL/2015-Kia-Forte-Koup",
-      "exterior_color": "Grey",
-      "interior_color": null,
-      "drivetrain": null,
-      "transmission": null,
-      "engine": "1.6L I-4 DI DOHC T/C 1.6L",
-      "mileage": 103880,
-      "fuel_type": "Gas",
-      "body_style_raw": "2D Coupe",
-      "description": "WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND",
-      "price": 13995,
-      "images": [
-        "https://autodepotrussellville.com/service/picture/25003/13546/d34db31ceb5df8c998ac23141cab4c7704868da1",
-        "https://autodepotrussellville.com/service/picture/25003/13546/05ba6e803c3cfdf7a3eed3596dcb3f91c85e9e79",
-        "https://autodepotrussellville.com/service/picture/25003/13546/9238f75739145f1bfdc785a7aa5aadc990515784",
-        "https://autodepotrussellville.com/service/picture/25003/13546/91453aff5e3c5b81006f3d86e5b56fde495d54da",
-        "https://autodepotrussellville.com/service/picture/25003/13546/861cdae3671c7a5c7df153abfc5509507da5d75a",
-        "https://autodepotrussellville.com/service/picture/25003/13546/d261351c0a870c8d563aeba96386db8620a34568",
-        "https://autodepotrussellville.com/service/picture/25003/13546/63a07b8f69922f5f8571073e5316c06720e0a8e5",
-        "https://autodepotrussellville.com/service/picture/25003/13546/e8b07476d455451e3bb8a538259ff870465e2544",
-        "https://autodepotrussellville.com/service/picture/25003/13546/f288804a8867867b88b51b6a6263a63164fb6b3b"
       ],
       "dealer_address": {
         "street": "16180 Highway 43",
