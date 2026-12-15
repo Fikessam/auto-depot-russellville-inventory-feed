@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:44:25.762Z",
+  "generated_at": "2026-12-15T14:44:59.701Z",
   "location": "Auto Depot Russellville",
   "total_vehicles": 15,
   "vehicles": [
@@ -333,47 +333,6 @@
       "availability": "AVAILABLE"
     },
     {
-      "vin": "KNDJP3A52F7769997",
-      "stock_number": "13513",
-      "condition": "used",
-      "year": 2015,
-      "make": "Kia",
-      "model": "Soul",
-      "trim": "+",
-      "title": "2015 Kia Soul +",
-      "url": "https://autodepotrussellville.com/inventory/25003/view/13513/Russellville-AL/2015-Kia-Soul",
-      "exterior_color": "Silver",
-      "interior_color": null,
-      "drivetrain": null,
-      "transmission": null,
-      "engine": "2.0L I-4 DI DOHC 2.0L",
-      "mileage": 131235,
-      "fuel_type": "Gas",
-      "body_style_raw": "4D Wagon",
-      "description": "WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND",
-      "price": 12995,
-      "images": [
-        "https://autodepotrussellville.com/service/picture/25003/13513/6cb1e7b4584a0e47debc965ba6b2292e4bdf155a",
-        "https://autodepotrussellville.com/service/picture/25003/13513/5811ee688671890c36db94d4ea40062b2760d865",
-        "https://autodepotrussellville.com/service/picture/25003/13513/a7b48e36fddfe323ef26a91ff087db0732dc0f58",
-        "https://autodepotrussellville.com/service/picture/25003/13513/53807c8e2b24884248dc2ef7d1ea881a62b957e3",
-        "https://autodepotrussellville.com/service/picture/25003/13513/c3529a5b4058ba57704cb00f58b9eb02d05b80c3",
-        "https://autodepotrussellville.com/service/picture/25003/13513/601cded34efc0667f2aca29468c44d5a0e814bdd",
-        "https://autodepotrussellville.com/service/picture/25003/13513/ab50e592cbaf9afb794df5e8086e143e5f9555a9",
-        "https://autodepotrussellville.com/service/picture/25003/13513/96af247c8c801284b68e22445f0112786d9aeb57",
-        "https://autodepotrussellville.com/service/picture/25003/13513/a0556fa7fe5b0e03b19db9febd25cb424065ce5f"
-      ],
-      "dealer_address": {
-        "street": "16180 Highway 43",
-        "city": "Russellville",
-        "state": "AL",
-        "zip": "35653",
-        "country": "US"
-      },
-      "dealer_phone": "256-331-3333",
-      "availability": "AVAILABLE"
-    },
-    {
       "vin": "KNDJN2A28F7115124",
       "stock_number": "13494",
       "condition": "used",
@@ -403,6 +362,47 @@
         "https://autodepotrussellville.com/service/picture/25003/13494/a88b4e34eb31a7949a069201dfd5c8f67a3f2b6d",
         "https://autodepotrussellville.com/service/picture/25003/13494/aaacbe35fbe659d35111396207c14bdf5430cb6b",
         "https://autodepotrussellville.com/service/picture/25003/13494/356f4c90330353a717b4abdab415be2be4597d20"
+      ],
+      "dealer_address": {
+        "street": "16180 Highway 43",
+        "city": "Russellville",
+        "state": "AL",
+        "zip": "35653",
+        "country": "US"
+      },
+      "dealer_phone": "256-331-3333",
+      "availability": "AVAILABLE"
+    },
+    {
+      "vin": "KNDJP3A52F7769997",
+      "stock_number": "13513",
+      "condition": "used",
+      "year": 2015,
+      "make": "Kia",
+      "model": "Soul",
+      "trim": "+",
+      "title": "2015 Kia Soul +",
+      "url": "https://autodepotrussellville.com/inventory/25003/view/13513/Russellville-AL/2015-Kia-Soul",
+      "exterior_color": "Silver",
+      "interior_color": null,
+      "drivetrain": null,
+      "transmission": null,
+      "engine": "2.0L I-4 DI DOHC 2.0L",
+      "mileage": 131235,
+      "fuel_type": "Gas",
+      "body_style_raw": "4D Wagon",
+      "description": "WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND",
+      "price": 12995,
+      "images": [
+        "https://autodepotrussellville.com/service/picture/25003/13513/6cb1e7b4584a0e47debc965ba6b2292e4bdf155a",
+        "https://autodepotrussellville.com/service/picture/25003/13513/5811ee688671890c36db94d4ea40062b2760d865",
+        "https://autodepotrussellville.com/service/picture/25003/13513/a7b48e36fddfe323ef26a91ff087db0732dc0f58",
+        "https://autodepotrussellville.com/service/picture/25003/13513/53807c8e2b24884248dc2ef7d1ea881a62b957e3",
+        "https://autodepotrussellville.com/service/picture/25003/13513/c3529a5b4058ba57704cb00f58b9eb02d05b80c3",
+        "https://autodepotrussellville.com/service/picture/25003/13513/601cded34efc0667f2aca29468c44d5a0e814bdd",
+        "https://autodepotrussellville.com/service/picture/25003/13513/ab50e592cbaf9afb794df5e8086e143e5f9555a9",
+        "https://autodepotrussellville.com/service/picture/25003/13513/96af247c8c801284b68e22445f0112786d9aeb57",
+        "https://autodepotrussellville.com/service/picture/25003/13513/a0556fa7fe5b0e03b19db9febd25cb424065ce5f"
       ],
       "dealer_address": {
         "street": "16180 Highway 43",
@@ -496,6 +496,47 @@
       "availability": "AVAILABLE"
     },
     {
+      "vin": "5N1AT2MT2JC735148",
+      "stock_number": "13544",
+      "condition": "used",
+      "year": 2018,
+      "make": "Nissan",
+      "model": "Rogue",
+      "trim": "SL",
+      "title": "2018 Nissan Rogue SL",
+      "url": "https://autodepotrussellville.com/inventory/25003/view/13544/Russellville-AL/2018-Nissan-Rogue",
+      "exterior_color": "Grey",
+      "interior_color": null,
+      "drivetrain": null,
+      "transmission": null,
+      "engine": "2.5L I-4 MPI DOHC 2.5L",
+      "mileage": 135431,
+      "fuel_type": "Gas",
+      "body_style_raw": "4D SUV FWD",
+      "description": "WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND",
+      "price": 14995,
+      "images": [
+        "https://autodepotrussellville.com/service/picture/25003/13544/794fb933bc143a00329a0bbb4d6fb42b30168fe1",
+        "https://autodepotrussellville.com/service/picture/25003/13544/eec6867b6d2f50a23adba929d8801e92caf4b30c",
+        "https://autodepotrussellville.com/service/picture/25003/13544/39ca930a0b9214be6eea12d53798f9f8dd0ec4e7",
+        "https://autodepotrussellville.com/service/picture/25003/13544/a5a1b6a35d718f5618e3ea3f0ca050ab37a23c23",
+        "https://autodepotrussellville.com/service/picture/25003/13544/f24aa2647ed39b896a6b8719ebfb009d544a94f6",
+        "https://autodepotrussellville.com/service/picture/25003/13544/d6be25a5334eb517b20935b98d1043ec33a19f15",
+        "https://autodepotrussellville.com/service/picture/25003/13544/fe6efb6674cc5f1458774fcdec64842804a3e495",
+        "https://autodepotrussellville.com/service/picture/25003/13544/ca149806ea5351002b809b830264ae3f94d67ec1",
+        "https://autodepotrussellville.com/service/picture/25003/13544/cc11cf6db7ea9d46cc595c6305ffe6e5f581acec"
+      ],
+      "dealer_address": {
+        "street": "16180 Highway 43",
+        "city": "Russellville",
+        "state": "AL",
+        "zip": "35653",
+        "country": "US"
+      },
+      "dealer_phone": "256-331-3333",
+      "availability": "AVAILABLE"
+    },
+    {
       "vin": "KNMAT2MT6JP565826",
       "stock_number": "13555",
       "condition": "used",
@@ -535,47 +576,6 @@
       },
       "dealer_phone": "256-331-3333",
       "availability": "AVAILABLE"
-    },
-    {
-      "vin": "5NPDH4AE0FH557708",
-      "stock_number": "13529",
-      "condition": "used",
-      "year": 2015,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "trim": "Limited",
-      "title": "2015 Hyundai Elantra Limited",
-      "url": "https://autodepotrussellville.com/inventory/25003/view/13529/Russellville-AL/2015-Hyundai-Elantra",
-      "exterior_color": "Silver",
-      "interior_color": null,
-      "drivetrain": null,
-      "transmission": null,
-      "engine": "1.8L I-4 MPI DOHC 1.8L",
-      "mileage": 115999,
-      "fuel_type": "Gas",
-      "body_style_raw": "4D Sedan",
-      "description": "WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND",
-      "price": 11995,
-      "images": [
-        "https://autodepotrussellville.com/service/picture/25003/13529/8972eae39be743d2e9b4f1f6e3d2bff5e4b57b56",
-        "https://autodepotrussellville.com/service/picture/25003/13529/45413c43e01e830cae27d9670b86c0667d92cac2",
-        "https://autodepotrussellville.com/service/picture/25003/13529/9691723e23b752965be6fe3b363a9e22135a8f6c",
-        "https://autodepotrussellville.com/service/picture/25003/13529/4818e9cdc6b330aa76e593308ef2bcaac880db3f",
-        "https://autodepotrussellville.com/service/picture/25003/13529/927899c3c905f722b5313c68f1946446a959564c",
-        "https://autodepotrussellville.com/service/picture/25003/13529/95c2211c14a5dac2b99dbe83b2815cb9e65cdf2f",
-        "https://autodepotrussellville.com/service/picture/25003/13529/02b0d4ca1b76cb6291b6866222447479b9059ffb",
-        "https://autodepotrussellville.com/service/picture/25003/13529/7c0d6e868b18c74ed1a2eb5a0e11872c86b4981c",
-        "https://autodepotrussellville.com/service/picture/25003/13529/40d0c2e9134403a68812e93a79188d67a4b1a166"
-      ],
-      "dealer_address": {
-        "street": "16180 Highway 43",
-        "city": "Russellville",
-        "state": "AL",
-        "zip": "35653",
-        "country": "US"
-      },
-      "dealer_phone": "256-331-3333",
-      "availability": "SOLD"
     },
     {
       "vin": "1HGCR2F5XEA291644",

@@ -463,63 +463,6 @@
     </image>
   </listing>
   <listing>
-    <vehicle_id>13513</vehicle_id>
-    <description>131,235 miles, Silver exterior, 2.0L I-4 DI DOHC 2.0L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
-    <url>https://autodepotrussellville.com/inventory/25003/view/13513/Russellville-AL/2015-Kia-Soul</url>
-    <title>2015 Kia Soul +</title>
-    <body_style>SUV</body_style>
-    <price>12995.00 USD</price>
-    <address format="simple">
-      <component name="addr1">16180 Highway 43</component>
-      <component name="city">Russellville</component>
-      <component name="region">AL</component>
-      <component name="postal_code">35653</component>
-      <component name="country">US</component>
-    </address>
-    <make>Kia</make>
-    <model>Soul</model>
-    <year>2015</year>
-    <vin>KNDJP3A52F7769997</vin>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>AVAILABLE</availability>
-    <mileage>
-      <unit>MI</unit>
-      <value>131235</value>
-    </mileage>
-    <transmission></transmission>
-    <drivetrain></drivetrain>
-    <exterior_color>Silver</exterior_color>
-    <interior_color></interior_color>
-    <vehicle_type>car_truck</vehicle_type>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13513/6cb1e7b4584a0e47debc965ba6b2292e4bdf155a</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13513/5811ee688671890c36db94d4ea40062b2760d865</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13513/a7b48e36fddfe323ef26a91ff087db0732dc0f58</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13513/53807c8e2b24884248dc2ef7d1ea881a62b957e3</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13513/c3529a5b4058ba57704cb00f58b9eb02d05b80c3</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13513/601cded34efc0667f2aca29468c44d5a0e814bdd</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13513/ab50e592cbaf9afb794df5e8086e143e5f9555a9</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13513/96af247c8c801284b68e22445f0112786d9aeb57</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13513/a0556fa7fe5b0e03b19db9febd25cb424065ce5f</url>
-    </image>
-  </listing>
-  <listing>
     <vehicle_id>13494</vehicle_id>
     <description>123,855 miles, Black exterior, 6 SPEED MANUAL, 1.6L I-4 DI DOHC CVVT 1.6 — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
     <url>https://autodepotrussellville.com/inventory/25003/view/13494/Russellville-AL/2015-Kia-Soul</url>
@@ -574,6 +517,63 @@
     </image>
     <image>
       <url>https://autodepotrussellville.com/service/picture/25003/13494/356f4c90330353a717b4abdab415be2be4597d20</url>
+    </image>
+  </listing>
+  <listing>
+    <vehicle_id>13513</vehicle_id>
+    <description>131,235 miles, Silver exterior, 2.0L I-4 DI DOHC 2.0L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
+    <url>https://autodepotrussellville.com/inventory/25003/view/13513/Russellville-AL/2015-Kia-Soul</url>
+    <title>2015 Kia Soul +</title>
+    <body_style>SUV</body_style>
+    <price>12995.00 USD</price>
+    <address format="simple">
+      <component name="addr1">16180 Highway 43</component>
+      <component name="city">Russellville</component>
+      <component name="region">AL</component>
+      <component name="postal_code">35653</component>
+      <component name="country">US</component>
+    </address>
+    <make>Kia</make>
+    <model>Soul</model>
+    <year>2015</year>
+    <vin>KNDJP3A52F7769997</vin>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>AVAILABLE</availability>
+    <mileage>
+      <unit>MI</unit>
+      <value>131235</value>
+    </mileage>
+    <transmission></transmission>
+    <drivetrain></drivetrain>
+    <exterior_color>Silver</exterior_color>
+    <interior_color></interior_color>
+    <vehicle_type>car_truck</vehicle_type>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13513/6cb1e7b4584a0e47debc965ba6b2292e4bdf155a</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13513/5811ee688671890c36db94d4ea40062b2760d865</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13513/a7b48e36fddfe323ef26a91ff087db0732dc0f58</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13513/53807c8e2b24884248dc2ef7d1ea881a62b957e3</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13513/c3529a5b4058ba57704cb00f58b9eb02d05b80c3</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13513/601cded34efc0667f2aca29468c44d5a0e814bdd</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13513/ab50e592cbaf9afb794df5e8086e143e5f9555a9</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13513/96af247c8c801284b68e22445f0112786d9aeb57</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13513/a0556fa7fe5b0e03b19db9febd25cb424065ce5f</url>
     </image>
   </listing>
   <listing>
@@ -688,6 +688,63 @@
     </image>
   </listing>
   <listing>
+    <vehicle_id>13544</vehicle_id>
+    <description>135,431 miles, Grey exterior, 2.5L I-4 MPI DOHC 2.5L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
+    <url>https://autodepotrussellville.com/inventory/25003/view/13544/Russellville-AL/2018-Nissan-Rogue</url>
+    <title>2018 Nissan Rogue SL</title>
+    <body_style>SUV</body_style>
+    <price>14995.00 USD</price>
+    <address format="simple">
+      <component name="addr1">16180 Highway 43</component>
+      <component name="city">Russellville</component>
+      <component name="region">AL</component>
+      <component name="postal_code">35653</component>
+      <component name="country">US</component>
+    </address>
+    <make>Nissan</make>
+    <model>Rogue</model>
+    <year>2018</year>
+    <vin>5N1AT2MT2JC735148</vin>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>AVAILABLE</availability>
+    <mileage>
+      <unit>MI</unit>
+      <value>135431</value>
+    </mileage>
+    <transmission></transmission>
+    <drivetrain></drivetrain>
+    <exterior_color>Grey</exterior_color>
+    <interior_color></interior_color>
+    <vehicle_type>car_truck</vehicle_type>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13544/794fb933bc143a00329a0bbb4d6fb42b30168fe1</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13544/eec6867b6d2f50a23adba929d8801e92caf4b30c</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13544/39ca930a0b9214be6eea12d53798f9f8dd0ec4e7</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13544/a5a1b6a35d718f5618e3ea3f0ca050ab37a23c23</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13544/f24aa2647ed39b896a6b8719ebfb009d544a94f6</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13544/d6be25a5334eb517b20935b98d1043ec33a19f15</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13544/fe6efb6674cc5f1458774fcdec64842804a3e495</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13544/ca149806ea5351002b809b830264ae3f94d67ec1</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13544/cc11cf6db7ea9d46cc595c6305ffe6e5f581acec</url>
+    </image>
+  </listing>
+  <listing>
     <vehicle_id>13555</vehicle_id>
     <description>124,006 miles, Grey exterior, 2.5L I-4 MPI DOHC 2.5L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
     <url>https://autodepotrussellville.com/inventory/25003/view/13555/Russellville-AL/2018-Nissan-Rogue</url>
@@ -742,63 +799,6 @@
     </image>
     <image>
       <url>https://autodepotrussellville.com/service/picture/25003/13555/137a9b12edc5f094d23886f972fb311f1221cb79</url>
-    </image>
-  </listing>
-  <listing>
-    <vehicle_id>13529</vehicle_id>
-    <description>115,999 miles, Silver exterior, 1.8L I-4 MPI DOHC 1.8L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
-    <url>https://autodepotrussellville.com/inventory/25003/view/13529/Russellville-AL/2015-Hyundai-Elantra</url>
-    <title>2015 Hyundai Elantra Limited</title>
-    <body_style>SEDAN</body_style>
-    <price>11995.00 USD</price>
-    <address format="simple">
-      <component name="addr1">16180 Highway 43</component>
-      <component name="city">Russellville</component>
-      <component name="region">AL</component>
-      <component name="postal_code">35653</component>
-      <component name="country">US</component>
-    </address>
-    <make>Hyundai</make>
-    <model>Elantra</model>
-    <year>2015</year>
-    <vin>5NPDH4AE0FH557708</vin>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>SOLD</availability>
-    <mileage>
-      <unit>MI</unit>
-      <value>115999</value>
-    </mileage>
-    <transmission></transmission>
-    <drivetrain></drivetrain>
-    <exterior_color>Silver</exterior_color>
-    <interior_color></interior_color>
-    <vehicle_type>car_truck</vehicle_type>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/8972eae39be743d2e9b4f1f6e3d2bff5e4b57b56</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/45413c43e01e830cae27d9670b86c0667d92cac2</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/9691723e23b752965be6fe3b363a9e22135a8f6c</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/4818e9cdc6b330aa76e593308ef2bcaac880db3f</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/927899c3c905f722b5313c68f1946446a959564c</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/95c2211c14a5dac2b99dbe83b2815cb9e65cdf2f</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/02b0d4ca1b76cb6291b6866222447479b9059ffb</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/7c0d6e868b18c74ed1a2eb5a0e11872c86b4981c</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13529/40d0c2e9134403a68812e93a79188d67a4b1a166</url>
     </image>
   </listing>
   <listing>
