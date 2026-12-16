@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T14:44:59.701Z",
+  "generated_at": "2026-12-16T14:36:17.163Z",
   "location": "Auto Depot Russellville",
-  "total_vehicles": 15,
+  "total_vehicles": 16,
   "vehicles": [
     {
       "vin": "2GNALBEK2F6350884",
@@ -250,6 +250,47 @@
       "availability": "AVAILABLE"
     },
     {
+      "vin": "19XFC2F58GE016755",
+      "stock_number": "13551",
+      "condition": "used",
+      "year": 2016,
+      "make": "Honda",
+      "model": "Civic",
+      "trim": "LX",
+      "title": "2016 Honda Civic LX",
+      "url": "https://autodepotrussellville.com/inventory/25003/view/13551/Russellville-AL/2016-Honda-Civic",
+      "exterior_color": "Black",
+      "interior_color": null,
+      "drivetrain": null,
+      "transmission": null,
+      "engine": "2.0L I-4 MPI DOHC 2.0L",
+      "mileage": 181224,
+      "fuel_type": "Gas",
+      "body_style_raw": "4D Sedan",
+      "description": "WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND",
+      "price": 14995,
+      "images": [
+        "https://autodepotrussellville.com/service/picture/25003/13551/6e8d59ac18b1e6a286049aba2e076b8e1ef5f3d8",
+        "https://autodepotrussellville.com/service/picture/25003/13551/42fd7364fdd4033804201826c185fe16c1e676d4",
+        "https://autodepotrussellville.com/service/picture/25003/13551/5518ef964e14841355a4880efe6b69cac1951ad3",
+        "https://autodepotrussellville.com/service/picture/25003/13551/4e10749a616d99e891084289250b7c34c1d41d3e",
+        "https://autodepotrussellville.com/service/picture/25003/13551/b9c27e190119f4b7c4857d90376a0ab5341ce961",
+        "https://autodepotrussellville.com/service/picture/25003/13551/170eebe7db22604e7cc42c97d30babadd567917c",
+        "https://autodepotrussellville.com/service/picture/25003/13551/eb0b6cdb1decddbf9fb930413ea6666b5ed82122",
+        "https://autodepotrussellville.com/service/picture/25003/13551/be5a04503b4807de2dc6e210fc4306111c7ca814",
+        "https://autodepotrussellville.com/service/picture/25003/13551/4d984a24156bf933c841df94112064711587eda6"
+      ],
+      "dealer_address": {
+        "street": "16180 Highway 43",
+        "city": "Russellville",
+        "state": "AL",
+        "zip": "35653",
+        "country": "US"
+      },
+      "dealer_phone": "256-331-3333",
+      "availability": "AVAILABLE"
+    },
+    {
       "vin": "5FNRL5H61GB128389",
       "stock_number": "13501",
       "condition": "used",
@@ -456,6 +497,47 @@
       "availability": "AVAILABLE"
     },
     {
+      "vin": "1N4AL3AP5HC269040",
+      "stock_number": "13564",
+      "condition": "used",
+      "year": 2017,
+      "make": "Nissan",
+      "model": "Altima",
+      "trim": "SV",
+      "title": "2017 Nissan Altima SV",
+      "url": "https://autodepotrussellville.com/inventory/25003/view/13564/Russellville-AL/2017-Nissan-Altima",
+      "exterior_color": "White",
+      "interior_color": null,
+      "drivetrain": null,
+      "transmission": null,
+      "engine": "2.5L I-4 SMPI DOHC CVTCS ",
+      "mileage": 133611,
+      "fuel_type": "Gas",
+      "body_style_raw": "4D Sedan 2.5",
+      "description": "WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND",
+      "price": 14995,
+      "images": [
+        "https://autodepotrussellville.com/service/picture/25003/13564/1af89690d0704584c3972d5005cfddbd3f8bca3c",
+        "https://autodepotrussellville.com/service/picture/25003/13564/380422865645fd2dde52b77c5352486ef1ff08d0",
+        "https://autodepotrussellville.com/service/picture/25003/13564/c4bd12b4f0047deb8e07c7ce6920a553e9114598",
+        "https://autodepotrussellville.com/service/picture/25003/13564/de69ee1172b79274cf7b4b0c1697b0aa194750fa",
+        "https://autodepotrussellville.com/service/picture/25003/13564/2e093a9a65637d4d6de8bdbab5ef45f2f34a15f0",
+        "https://autodepotrussellville.com/service/picture/25003/13564/e41144a120ce8248c03af0f8a5a7b5b5aaf3bc99",
+        "https://autodepotrussellville.com/service/picture/25003/13564/d8a26bcbc21ae7049cf2ea73458a42873b602952",
+        "https://autodepotrussellville.com/service/picture/25003/13564/f5c947f701fcff3de413b42bead7d35a72bd81b4",
+        "https://autodepotrussellville.com/service/picture/25003/13564/fb15b2b760b79943c12baa7ebb9bdfffd926c729"
+      ],
+      "dealer_address": {
+        "street": "16180 Highway 43",
+        "city": "Russellville",
+        "state": "AL",
+        "zip": "35653",
+        "country": "US"
+      },
+      "dealer_phone": "256-331-3333",
+      "availability": "AVAILABLE"
+    },
+    {
       "vin": "1N4AL3AP9HC279862",
       "stock_number": "13531",
       "condition": "used",
@@ -576,47 +658,6 @@
       },
       "dealer_phone": "256-331-3333",
       "availability": "AVAILABLE"
-    },
-    {
-      "vin": "1HGCR2F5XEA291644",
-      "stock_number": "13536",
-      "condition": "used",
-      "year": 2014,
-      "make": "Honda",
-      "model": "Accord",
-      "trim": "Sport",
-      "title": "2014 Honda Accord Sport",
-      "url": "https://autodepotrussellville.com/inventory/25003/view/13536/Russellville-AL/2014-Honda-Accord",
-      "exterior_color": "White",
-      "interior_color": null,
-      "drivetrain": null,
-      "transmission": null,
-      "engine": "2.4L I-4 DI DOHC 2.4L",
-      "mileage": 130674,
-      "fuel_type": "Gas",
-      "body_style_raw": "4D Sedan",
-      "description": "WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND",
-      "price": 14995,
-      "images": [
-        "https://autodepotrussellville.com/service/picture/25003/13536/871fd88b41c1448ed7fa626f95a10cb3787c7235",
-        "https://autodepotrussellville.com/service/picture/25003/13536/4b030b257a2edcb07dd559dee7dc060b29d35bfb",
-        "https://autodepotrussellville.com/service/picture/25003/13536/2e549c04779b75657c9fe285790f8621948018e7",
-        "https://autodepotrussellville.com/service/picture/25003/13536/f8b18fa2f9f232a3ee29c1e142ed2d18ff71afcd",
-        "https://autodepotrussellville.com/service/picture/25003/13536/a8241f46e2702a0f7685abcf77fd3c9863bc7c42",
-        "https://autodepotrussellville.com/service/picture/25003/13536/be3138a047ea2c38c0e543776d5f5e6bd020577a",
-        "https://autodepotrussellville.com/service/picture/25003/13536/e80ff4c0c929555969d4d260526801b98948c0ef",
-        "https://autodepotrussellville.com/service/picture/25003/13536/6f79439ea0ddbfef4b92d65687b5517ab5bdfffb",
-        "https://autodepotrussellville.com/service/picture/25003/13536/51dd3f0ea33fc1ff27accdd67aa866b56aefcac9"
-      ],
-      "dealer_address": {
-        "street": "16180 Highway 43",
-        "city": "Russellville",
-        "state": "AL",
-        "zip": "35653",
-        "country": "US"
-      },
-      "dealer_phone": "256-331-3333",
-      "availability": "SOLD"
     }
   ]
 }
