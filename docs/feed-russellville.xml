@@ -4,63 +4,6 @@
 <listings>
   <title>Auto Depot Russellville</title>
   <listing>
-    <vehicle_id>13554</vehicle_id>
-    <description>143,013 miles, Silver exterior, 2.4L I-4 SIDI DOHC Flex 2 — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
-    <url>https://autodepotrussellville.com/inventory/25003/view/13554/Russellville-AL/2015-Chevrolet-Equinox</url>
-    <title>2015 Chevrolet Equinox LT</title>
-    <body_style>SUV</body_style>
-    <price>10995.00 USD</price>
-    <address format="simple">
-      <component name="addr1">16180 Highway 43</component>
-      <component name="city">Russellville</component>
-      <component name="region">AL</component>
-      <component name="postal_code">35653</component>
-      <component name="country">US</component>
-    </address>
-    <make>Chevrolet</make>
-    <model>Equinox</model>
-    <year>2015</year>
-    <vin>2GNALBEK2F6350884</vin>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>AVAILABLE</availability>
-    <mileage>
-      <unit>MI</unit>
-      <value>143013</value>
-    </mileage>
-    <transmission></transmission>
-    <drivetrain></drivetrain>
-    <exterior_color>Silver</exterior_color>
-    <interior_color></interior_color>
-    <vehicle_type>car_truck</vehicle_type>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/7d7b29689f4777d93e3201bca02dca146c6d5a25</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/224541e7efc59dd0d2517c265a1f534be4e064d1</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/294dfd8e8cb09cf64ab909f44fbc44bc77cdb7ad</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/6bce2d46a18835b1926b25335af6e3d4e4d178cb</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/1a27c71a9fdff3effbe4bb92888600bfc5cb5200</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/20791b9845d237a1c9810c95cf361b84613b3410</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/741853dbc75e5930e8830a89b96581fefb97a3fd</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/c8b0e519ebfdedeb49f16427fa510de094c265dc</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/1a751a6292f658feec8ae96ae764d32a4aa03056</url>
-    </image>
-  </listing>
-  <listing>
     <vehicle_id>13547</vehicle_id>
     <description>94,796 miles, Blue exterior, 1.5L I-4 DI PHEV 1.5L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
     <url>https://autodepotrussellville.com/inventory/25003/view/13547/Russellville-AL/2017-Chevrolet-Volt</url>
@@ -802,6 +745,63 @@
     </image>
   </listing>
   <listing>
+    <vehicle_id>13580</vehicle_id>
+    <description>149,395 miles, Grey exterior, 2.5L I-4 SMPI DOHC CVTCS  — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
+    <url>https://autodepotrussellville.com/inventory/25003/view/13580/Russellville-AL/2017-Nissan-Altima</url>
+    <title>2017 Nissan Altima SL</title>
+    <body_style>SEDAN</body_style>
+    <price>13995.00 USD</price>
+    <address format="simple">
+      <component name="addr1">16180 Highway 43</component>
+      <component name="city">Russellville</component>
+      <component name="region">AL</component>
+      <component name="postal_code">35653</component>
+      <component name="country">US</component>
+    </address>
+    <make>Nissan</make>
+    <model>Altima</model>
+    <year>2017</year>
+    <vin>1N4AL3AP1HC253224</vin>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>AVAILABLE</availability>
+    <mileage>
+      <unit>MI</unit>
+      <value>149395</value>
+    </mileage>
+    <transmission></transmission>
+    <drivetrain></drivetrain>
+    <exterior_color>Grey</exterior_color>
+    <interior_color></interior_color>
+    <vehicle_type>car_truck</vehicle_type>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/666d1b7229b6d5f63ee833c4c7ebd1b388c7450f</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/cf9c7d41ab32da40e8875d750b804fb7191c63e9</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/60b52b04313cc859af4a308a160f3f5c2610650a</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/1977f01daa05adce820c3c0e7c9af989fdcb4bb0</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/239bbb4130b6d6e1787468f662fa9f71a19dd134</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/2e0c42db5ba2c1a7308c039e9c129ff08b34dc89</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/a12eac996dd432da88e64b97963da037d9e5471c</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/4997cf86469e887b3bd4f08c6452292efa6fae97</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/b43e3ee0d9d92af7fe749ee2287113a66d3c1484</url>
+    </image>
+  </listing>
+  <listing>
     <vehicle_id>13544</vehicle_id>
     <description>135,431 miles, Grey exterior, 2.5L I-4 MPI DOHC 2.5L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
     <url>https://autodepotrussellville.com/inventory/25003/view/13544/Russellville-AL/2018-Nissan-Rogue</url>
@@ -916,6 +916,63 @@
     </image>
   </listing>
   <listing>
+    <vehicle_id>13497</vehicle_id>
+    <description>135,345 miles, Black exterior, 1.5L I-4 MPI SOHC Hybrid  — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
+    <url>https://autodepotrussellville.com/inventory/25003/view/13497/Russellville-AL/2013-Honda-Civic</url>
+    <title>2013 Honda Civic Hybrid</title>
+    <body_style>SEDAN</body_style>
+    <price>13995.00 USD</price>
+    <address format="simple">
+      <component name="addr1">16180 Highway 43</component>
+      <component name="city">Russellville</component>
+      <component name="region">AL</component>
+      <component name="postal_code">35653</component>
+      <component name="country">US</component>
+    </address>
+    <make>Honda</make>
+    <model>Civic</model>
+    <year>2013</year>
+    <vin>19XFB4F28DE001043</vin>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>SOLD</availability>
+    <mileage>
+      <unit>MI</unit>
+      <value>135345</value>
+    </mileage>
+    <transmission></transmission>
+    <drivetrain></drivetrain>
+    <exterior_color>Black</exterior_color>
+    <interior_color></interior_color>
+    <vehicle_type>car_truck</vehicle_type>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13497/1d0f7109fbb42894e21d8358ca080290b686a08a</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13497/da045842ed448c4297f2380500e5a40548682891</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13497/ce3fc598aa90106cc29e964b83a19ed3c2fc41dc</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13497/751764a50c44a8e7abaaf1ee10753b0920b6d9df</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13497/221e28d8ccc712893144cd2a88a57414abdfe56d</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13497/4b7637a5117caf0beef88e30f7b4e370a235a0cf</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13497/8770868b47457bf92bb7a8e68345e2f872cbdc4f</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13497/ea9ad5a7b44e9543f2a44fa89794a02bec272d48</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13497/1481c9c12103fa30ba547880df45b72dba2100f5</url>
+    </image>
+  </listing>
+  <listing>
     <vehicle_id>13539</vehicle_id>
     <description>181,428 miles, Grey exterior, 2.0L I-4 SMPI DOHC Hybrid — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
     <url>https://autodepotrussellville.com/inventory/25003/view/13539/Russellville-AL/2018-Ford-Fusion</url>
@@ -973,12 +1030,12 @@
     </image>
   </listing>
   <listing>
-    <vehicle_id>13497</vehicle_id>
-    <description>135,345 miles, Black exterior, 1.5L I-4 MPI SOHC Hybrid  — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
-    <url>https://autodepotrussellville.com/inventory/25003/view/13497/Russellville-AL/2013-Honda-Civic</url>
-    <title>2013 Honda Civic Hybrid</title>
-    <body_style>SEDAN</body_style>
-    <price>13995.00 USD</price>
+    <vehicle_id>13554</vehicle_id>
+    <description>143,013 miles, Silver exterior, 2.4L I-4 SIDI DOHC Flex 2 — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
+    <url>https://autodepotrussellville.com/inventory/25003/view/13554/Russellville-AL/2015-Chevrolet-Equinox</url>
+    <title>2015 Chevrolet Equinox LT</title>
+    <body_style>SUV</body_style>
+    <price>10995.00 USD</price>
     <address format="simple">
       <component name="addr1">16180 Highway 43</component>
       <component name="city">Russellville</component>
@@ -986,47 +1043,47 @@
       <component name="postal_code">35653</component>
       <component name="country">US</component>
     </address>
-    <make>Honda</make>
-    <model>Civic</model>
-    <year>2013</year>
-    <vin>19XFB4F28DE001043</vin>
+    <make>Chevrolet</make>
+    <model>Equinox</model>
+    <year>2015</year>
+    <vin>2GNALBEK2F6350884</vin>
     <state_of_vehicle>USED</state_of_vehicle>
     <availability>SOLD</availability>
     <mileage>
       <unit>MI</unit>
-      <value>135345</value>
+      <value>143013</value>
     </mileage>
     <transmission></transmission>
     <drivetrain></drivetrain>
-    <exterior_color>Black</exterior_color>
+    <exterior_color>Silver</exterior_color>
     <interior_color></interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13497/1d0f7109fbb42894e21d8358ca080290b686a08a</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13554/7d7b29689f4777d93e3201bca02dca146c6d5a25</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13497/da045842ed448c4297f2380500e5a40548682891</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13554/224541e7efc59dd0d2517c265a1f534be4e064d1</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13497/ce3fc598aa90106cc29e964b83a19ed3c2fc41dc</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13554/294dfd8e8cb09cf64ab909f44fbc44bc77cdb7ad</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13497/751764a50c44a8e7abaaf1ee10753b0920b6d9df</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13554/6bce2d46a18835b1926b25335af6e3d4e4d178cb</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13497/221e28d8ccc712893144cd2a88a57414abdfe56d</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13554/1a27c71a9fdff3effbe4bb92888600bfc5cb5200</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13497/4b7637a5117caf0beef88e30f7b4e370a235a0cf</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13554/20791b9845d237a1c9810c95cf361b84613b3410</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13497/8770868b47457bf92bb7a8e68345e2f872cbdc4f</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13554/741853dbc75e5930e8830a89b96581fefb97a3fd</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13497/ea9ad5a7b44e9543f2a44fa89794a02bec272d48</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13554/c8b0e519ebfdedeb49f16427fa510de094c265dc</url>
     </image>
     <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13497/1481c9c12103fa30ba547880df45b72dba2100f5</url>
+      <url>https://autodepotrussellville.com/service/picture/25003/13554/1a751a6292f658feec8ae96ae764d32a4aa03056</url>
     </image>
   </listing>
 </listings>
