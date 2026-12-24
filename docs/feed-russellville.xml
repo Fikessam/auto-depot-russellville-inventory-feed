@@ -916,63 +916,6 @@
     </image>
   </listing>
   <listing>
-    <vehicle_id>13554</vehicle_id>
-    <description>143,013 miles, Silver exterior, 2.4L I-4 SIDI DOHC Flex 2 — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
-    <url>https://autodepotrussellville.com/inventory/25003/view/13554/Russellville-AL/2015-Chevrolet-Equinox</url>
-    <title>2015 Chevrolet Equinox LT</title>
-    <body_style>SUV</body_style>
-    <price>10995.00 USD</price>
-    <address format="simple">
-      <component name="addr1">16180 Highway 43</component>
-      <component name="city">Russellville</component>
-      <component name="region">AL</component>
-      <component name="postal_code">35653</component>
-      <component name="country">US</component>
-    </address>
-    <make>Chevrolet</make>
-    <model>Equinox</model>
-    <year>2015</year>
-    <vin>2GNALBEK2F6350884</vin>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>SOLD</availability>
-    <mileage>
-      <unit>MI</unit>
-      <value>143013</value>
-    </mileage>
-    <transmission></transmission>
-    <drivetrain></drivetrain>
-    <exterior_color>Silver</exterior_color>
-    <interior_color></interior_color>
-    <vehicle_type>car_truck</vehicle_type>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/7d7b29689f4777d93e3201bca02dca146c6d5a25</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/224541e7efc59dd0d2517c265a1f534be4e064d1</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/294dfd8e8cb09cf64ab909f44fbc44bc77cdb7ad</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/6bce2d46a18835b1926b25335af6e3d4e4d178cb</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/1a27c71a9fdff3effbe4bb92888600bfc5cb5200</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/20791b9845d237a1c9810c95cf361b84613b3410</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/741853dbc75e5930e8830a89b96581fefb97a3fd</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/c8b0e519ebfdedeb49f16427fa510de094c265dc</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13554/1a751a6292f658feec8ae96ae764d32a4aa03056</url>
-    </image>
-  </listing>
-  <listing>
     <vehicle_id>13555</vehicle_id>
     <description>124,006 miles, Grey exterior, 2.5L I-4 MPI DOHC 2.5L — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
     <url>https://autodepotrussellville.com/inventory/25003/view/13555/Russellville-AL/2018-Nissan-Rogue</url>

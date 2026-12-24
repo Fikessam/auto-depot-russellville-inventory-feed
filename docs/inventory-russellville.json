@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T23:48:43.283Z",
+  "generated_at": "2026-12-24T14:05:49.405Z",
   "location": "Auto Depot Russellville",
-  "total_vehicles": 18,
+  "total_vehicles": 17,
   "vehicles": [
     {
       "vin": "1G1RC6S51HU192312",
@@ -658,47 +658,6 @@
       },
       "dealer_phone": "256-331-3333",
       "availability": "AVAILABLE"
-    },
-    {
-      "vin": "2GNALBEK2F6350884",
-      "stock_number": "13554",
-      "condition": "used",
-      "year": 2015,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "trim": "LT",
-      "title": "2015 Chevrolet Equinox LT",
-      "url": "https://autodepotrussellville.com/inventory/25003/view/13554/Russellville-AL/2015-Chevrolet-Equinox",
-      "exterior_color": "Silver",
-      "interior_color": null,
-      "drivetrain": null,
-      "transmission": null,
-      "engine": "2.4L I-4 SIDI DOHC Flex 2",
-      "mileage": 143013,
-      "fuel_type": "Gas",
-      "body_style_raw": "4D SUV FWD",
-      "description": "WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND",
-      "price": 10995,
-      "images": [
-        "https://autodepotrussellville.com/service/picture/25003/13554/7d7b29689f4777d93e3201bca02dca146c6d5a25",
-        "https://autodepotrussellville.com/service/picture/25003/13554/224541e7efc59dd0d2517c265a1f534be4e064d1",
-        "https://autodepotrussellville.com/service/picture/25003/13554/294dfd8e8cb09cf64ab909f44fbc44bc77cdb7ad",
-        "https://autodepotrussellville.com/service/picture/25003/13554/6bce2d46a18835b1926b25335af6e3d4e4d178cb",
-        "https://autodepotrussellville.com/service/picture/25003/13554/1a27c71a9fdff3effbe4bb92888600bfc5cb5200",
-        "https://autodepotrussellville.com/service/picture/25003/13554/20791b9845d237a1c9810c95cf361b84613b3410",
-        "https://autodepotrussellville.com/service/picture/25003/13554/741853dbc75e5930e8830a89b96581fefb97a3fd",
-        "https://autodepotrussellville.com/service/picture/25003/13554/c8b0e519ebfdedeb49f16427fa510de094c265dc",
-        "https://autodepotrussellville.com/service/picture/25003/13554/1a751a6292f658feec8ae96ae764d32a4aa03056"
-      ],
-      "dealer_address": {
-        "street": "16180 Highway 43",
-        "city": "Russellville",
-        "state": "AL",
-        "zip": "35653",
-        "country": "US"
-      },
-      "dealer_phone": "256-331-3333",
-      "availability": "SOLD"
     },
     {
       "vin": "KNMAT2MT6JP565826",
