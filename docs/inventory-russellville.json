@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T15:32:55.213Z",
+  "generated_at": "2026-12-26T18:04:56.487Z",
   "location": "Auto Depot Russellville",
-  "total_vehicles": 17,
+  "total_vehicles": 16,
   "vehicles": [
     {
       "vin": "1G1RC6S51HU192312",
@@ -658,47 +658,6 @@
       },
       "dealer_phone": "256-331-3333",
       "availability": "AVAILABLE"
-    },
-    {
-      "vin": "KNMAT2MT6JP565826",
-      "stock_number": "13555",
-      "condition": "used",
-      "year": 2018,
-      "make": "Nissan",
-      "model": "Rogue",
-      "trim": "SV",
-      "title": "2018 Nissan Rogue SV",
-      "url": "https://autodepotrussellville.com/inventory/25003/view/13555/Russellville-AL/2018-Nissan-Rogue",
-      "exterior_color": "Grey",
-      "interior_color": null,
-      "drivetrain": null,
-      "transmission": null,
-      "engine": "2.5L I-4 MPI DOHC 2.5L",
-      "mileage": 124006,
-      "fuel_type": "Gas",
-      "body_style_raw": "4D SUV FWD",
-      "description": "WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND",
-      "price": 14995,
-      "images": [
-        "https://autodepotrussellville.com/service/picture/25003/13555/2dd7dbd34fd8d76a4cf8466700c371f3d366f972",
-        "https://autodepotrussellville.com/service/picture/25003/13555/5cd47d2d943d603cf9ea3c39752ef0db48a5a655",
-        "https://autodepotrussellville.com/service/picture/25003/13555/cda3b8af9fc0767e22db5e05e94e27f246a33f07",
-        "https://autodepotrussellville.com/service/picture/25003/13555/992b9a9943b6b82a6198df8edec6fac5ee79b148",
-        "https://autodepotrussellville.com/service/picture/25003/13555/cca46b487124431f730406e83d54efd72b749fea",
-        "https://autodepotrussellville.com/service/picture/25003/13555/ce44de2f8a67d5ce21e76a17d367156bd2a81d41",
-        "https://autodepotrussellville.com/service/picture/25003/13555/8b1934be0bdfe1b25a4d2f8b96edb1dd571a262c",
-        "https://autodepotrussellville.com/service/picture/25003/13555/084df57967eef7473a5cc8532feb4636a8fb215c",
-        "https://autodepotrussellville.com/service/picture/25003/13555/137a9b12edc5f094d23886f972fb311f1221cb79"
-      ],
-      "dealer_address": {
-        "street": "16180 Highway 43",
-        "city": "Russellville",
-        "state": "AL",
-        "zip": "35653",
-        "country": "US"
-      },
-      "dealer_phone": "256-331-3333",
-      "availability": "SOLD"
     }
   ]
 }
