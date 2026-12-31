@@ -748,63 +748,6 @@
     </image>
   </listing>
   <listing>
-    <vehicle_id>13580</vehicle_id>
-    <description>149,395 miles, Grey exterior, 2.5L I-4 SMPI DOHC CVTCS  — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
-    <url>https://autodepotrussellville.com/inventory/25003/view/13580/Russellville-AL/2017-Nissan-Altima</url>
-    <title>2017 Nissan Altima SL</title>
-    <body_style>SEDAN</body_style>
-    <price>13995.00 USD</price>
-    <address format="simple">
-      <component name="addr1">16180 Highway 43</component>
-      <component name="city">Russellville</component>
-      <component name="region">AL</component>
-      <component name="postal_code">35653</component>
-      <component name="country">US</component>
-    </address>
-    <make>Nissan</make>
-    <model>Altima</model>
-    <year>2017</year>
-    <vin>1N4AL3AP1HC253224</vin>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>SOLD</availability>
-    <mileage>
-      <unit>MI</unit>
-      <value>149395</value>
-    </mileage>
-    <transmission></transmission>
-    <drivetrain></drivetrain>
-    <exterior_color>Grey</exterior_color>
-    <interior_color></interior_color>
-    <vehicle_type>car_truck</vehicle_type>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13580/666d1b7229b6d5f63ee833c4c7ebd1b388c7450f</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13580/cf9c7d41ab32da40e8875d750b804fb7191c63e9</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13580/60b52b04313cc859af4a308a160f3f5c2610650a</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13580/1977f01daa05adce820c3c0e7c9af989fdcb4bb0</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13580/239bbb4130b6d6e1787468f662fa9f71a19dd134</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13580/2e0c42db5ba2c1a7308c039e9c129ff08b34dc89</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13580/a12eac996dd432da88e64b97963da037d9e5471c</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13580/4997cf86469e887b3bd4f08c6452292efa6fae97</url>
-    </image>
-    <image>
-      <url>https://autodepotrussellville.com/service/picture/25003/13580/b43e3ee0d9d92af7fe749ee2287113a66d3c1484</url>
-    </image>
-  </listing>
-  <listing>
     <vehicle_id>13531</vehicle_id>
     <description>132,009 miles, White exterior, 2.5L I-4 SMPI DOHC CVTCS  — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
     <url>https://autodepotrussellville.com/inventory/25003/view/13531/Russellville-AL/2017-Nissan-Altima</url>
@@ -913,6 +856,63 @@
     </image>
     <image>
       <url>https://autodepotrussellville.com/service/picture/25003/13544/cc11cf6db7ea9d46cc595c6305ffe6e5f581acec</url>
+    </image>
+  </listing>
+  <listing>
+    <vehicle_id>13580</vehicle_id>
+    <description>149,395 miles, Grey exterior, 2.5L I-4 SMPI DOHC CVTCS  — WE OFFER 12.9% FINANCING WITH THE ABILITY TO SAVE $1,000.00 OFF THE END OF YOUR CONTRACT SIMPLY BY BEING ON TIME WITH PAYMENTS AND FOR ADDED PEACE WE OFFER AUTO DEPOT PROTECTION PLUS, AN AFFORDABLE SERVICE CONTRACT DESIGNED WITH YOU IN MIND</description>
+    <url>https://autodepotrussellville.com/inventory/25003/view/13580/Russellville-AL/2017-Nissan-Altima</url>
+    <title>2017 Nissan Altima SL</title>
+    <body_style>SEDAN</body_style>
+    <price>13995.00 USD</price>
+    <address format="simple">
+      <component name="addr1">16180 Highway 43</component>
+      <component name="city">Russellville</component>
+      <component name="region">AL</component>
+      <component name="postal_code">35653</component>
+      <component name="country">US</component>
+    </address>
+    <make>Nissan</make>
+    <model>Altima</model>
+    <year>2017</year>
+    <vin>1N4AL3AP1HC253224</vin>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>SOLD</availability>
+    <mileage>
+      <unit>MI</unit>
+      <value>149395</value>
+    </mileage>
+    <transmission></transmission>
+    <drivetrain></drivetrain>
+    <exterior_color>Grey</exterior_color>
+    <interior_color></interior_color>
+    <vehicle_type>car_truck</vehicle_type>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/666d1b7229b6d5f63ee833c4c7ebd1b388c7450f</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/cf9c7d41ab32da40e8875d750b804fb7191c63e9</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/60b52b04313cc859af4a308a160f3f5c2610650a</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/1977f01daa05adce820c3c0e7c9af989fdcb4bb0</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/239bbb4130b6d6e1787468f662fa9f71a19dd134</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/2e0c42db5ba2c1a7308c039e9c129ff08b34dc89</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/a12eac996dd432da88e64b97963da037d9e5471c</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/4997cf86469e887b3bd4f08c6452292efa6fae97</url>
+    </image>
+    <image>
+      <url>https://autodepotrussellville.com/service/picture/25003/13580/b43e3ee0d9d92af7fe749ee2287113a66d3c1484</url>
     </image>
   </listing>
 </listings>
